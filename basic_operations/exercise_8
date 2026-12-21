@@ -1,0 +1,5 @@
+# To what value does the following expression evaluate?
+
+'12' < '9'
+
+# It will return True because strings are compared lexicographically. So, the '1' is being compared to the '9' which is true because 1 is less than 9.

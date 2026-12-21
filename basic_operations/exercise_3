@@ -1,0 +1,5 @@
+What does the following code do? Why?
+
+print('5' + '10')
+
+The code will print out "510". Because the '5' and the '10' are strings the + operator performs string concactenation instead of addition.
