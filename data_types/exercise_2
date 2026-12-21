@@ -1,0 +1,21 @@
+Create a tuple called names that contains several pet names. For Instance:
+
+
+Asta
+Butterscotch
+Pudding
+Neptune
+Darwin
+
+
+names = ('Asta', 'Butterscotch', 'Pudding', Neptune', 'Darwin')
+
+or
+
+names = (
+	'Asta',
+	'Butterscotch',
+	'Pudding',
+	'Neptune',
+	'Darwin',
+)
